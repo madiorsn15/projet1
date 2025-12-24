@@ -1,0 +1,31 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+}
+h1 ,p,h4,h3 {
+text-align: center;
+margin: 24px;
+}
+.filiere {
+    font-size: 35px;
+}
+.navbar {
+    font-weight: 16px;
+    font-size: 24px;
+    text-align: left;
+    
+}
+img{
+    
+   margin: 30px 0;
+    
+    width: 200px;
+}
+h1{
+   font-size: 35px;
+   margin-top: 20px;
+    
+}
+strong {
+    text-transform: uppercase;
+}
